@@ -1,0 +1,779 @@
+{
+ "GT1_feo_orbital_vs_sample": {
+  "table": [
+   {
+    "site_id": "L002",
+    "mission": "Apollo 11",
+    "samples": "10084: 15.8",
+    "sample_mean_feo_wt_pct": 15.8,
+    "orbital_window_feo_wt_pct": 18.52,
+    "abs_dev_wt_pct": 2.72
+   },
+   {
+    "site_id": "L003",
+    "mission": "Apollo 12",
+    "samples": "12001: 17.2",
+    "sample_mean_feo_wt_pct": 17.2,
+    "orbital_window_feo_wt_pct": 17.2,
+    "abs_dev_wt_pct": 0.0
+   },
+   {
+    "site_id": "L004",
+    "mission": "Apollo 14",
+    "samples": "14163: 10.5",
+    "sample_mean_feo_wt_pct": 10.5,
+    "orbital_window_feo_wt_pct": 11.93,
+    "abs_dev_wt_pct": 1.43
+   },
+   {
+    "site_id": "L005",
+    "mission": "Apollo 15",
+    "samples": "15221: 11.3; 15271: 12.8",
+    "sample_mean_feo_wt_pct": 12.05,
+    "orbital_window_feo_wt_pct": 12.24,
+    "abs_dev_wt_pct": 0.19
+   },
+   {
+    "site_id": "L006",
+    "mission": "Apollo 16",
+    "samples": "64501: 4.2; 67461: 4.2",
+    "sample_mean_feo_wt_pct": 4.2,
+    "orbital_window_feo_wt_pct": 6.97,
+    "abs_dev_wt_pct": 2.77
+   },
+   {
+    "site_id": "L001",
+    "mission": "Apollo 17",
+    "samples": "76501: 10.8; 78221: 12.6",
+    "sample_mean_feo_wt_pct": 11.7,
+    "orbital_window_feo_wt_pct": 11.07,
+    "abs_dev_wt_pct": 0.63
+   }
+  ],
+  "stats": {
+   "n_missions": 6,
+   "mean_abs_dev_wt_pct": 1.29,
+   "max_abs_dev_wt_pct": 2.77,
+   "pearson_r": 0.948
+  },
+  "sample_source": "Heiken, Vaniman & French, Lunar Sourcebook (1991), Ch. 7 Table 7.16 \u2014 read and verified from the primary-source PDF (lpi.usra.edu) during this audit",
+  "caveat": "orbital value = 12-km window mean (unit mixing); sample value = single-spot bulk soil; deviations reflect local heterogeneity, not measurement error alone"
+ },
+ "GT2_mola_vs_published_elevation": {
+  "table": [
+   {
+    "site_id": "M002",
+    "site": "Gale Crater (Curiosity)",
+    "published_touchdown_elev_m": -4500.971,
+    "window_core_mean_elev_m": -2296.7,
+    "window_min_elev_m": -4606.0,
+    "abs_dev_m": 2204.2,
+    "abs_dev_window_min_m": 105.0,
+    "published_source": "MOLA-derived touchdown elevation, Curiosity/MSL lineage reference (Remote Sensing 2025, as cited in the program's ORCA report)"
+   },
+   {
+    "site_id": "M001",
+    "site": "Jezero Crater (Perseverance)",
+    "published_touchdown_elev_m": -2600.0,
+    "window_core_mean_elev_m": -2290.2,
+    "window_min_elev_m": -3460.9,
+    "abs_dev_m": 309.8,
+    "abs_dev_window_min_m": 860.9,
+    "published_source": "approx. -2.6 km class, Mars 2020 mission documentation (as cited in the program's ORCA report)"
+   }
+  ],
+  "caveat": "published value = touchdown point elevation; window value = 12-km core mean at 463 m posting over crater terrain (footprint mismatch is expected and reported)"
+ },
+ "GT3_same_recipe_earth_check": {
+  "per_site": [
+   {
+    "site_id": "E001",
+    "elev_mean_m_shipped": 1774.515,
+    "elev_mean_m_reacquired": 1773.5537,
+    "relief_m_shipped": 1728.2579,
+    "relief_m_reacquired": 2074.2362,
+    "elev_std_m_shipped": 481.8191,
+    "elev_std_m_reacquired": 481.0474,
+    "slope_mean_deg_shipped": 23.2895,
+    "slope_mean_deg_reacquired": 23.6325
+   },
+   {
+    "site_id": "E002",
+    "elev_mean_m_shipped": 2632.9636,
+    "elev_mean_m_reacquired": 2632.7561,
+    "relief_m_shipped": 496.4571,
+    "relief_m_reacquired": 707.8792,
+    "elev_std_m_shipped": 140.5262,
+    "elev_std_m_reacquired": 140.4308,
+    "slope_mean_deg_shipped": 5.2079,
+    "slope_mean_deg_reacquired": 5.3373
+   },
+   {
+    "site_id": "E003",
+    "elev_mean_m_shipped": 832.646,
+    "elev_mean_m_reacquired": 832.6031,
+    "relief_m_shipped": 705.9334,
+    "relief_m_reacquired": 996.9805,
+    "elev_std_m_shipped": 200.1516,
+    "elev_std_m_reacquired": 200.3304,
+    "slope_mean_deg_shipped": 8.7068,
+    "slope_mean_deg_reacquired": 8.9671
+   },
+   {
+    "site_id": "E004",
+    "elev_mean_m_shipped": 772.6014,
+    "elev_mean_m_reacquired": 772.3625,
+    "relief_m_shipped": 524.0335,
+    "relief_m_reacquired": 841.8652,
+    "elev_std_m_shipped": 124.5243,
+    "elev_std_m_reacquired": 124.2575,
+    "slope_mean_deg_shipped": 5.7112,
+    "slope_mean_deg_reacquired": 5.9911
+   },
+   {
+    "site_id": "E005",
+    "elev_mean_m_shipped": 433.8716,
+    "elev_mean_m_reacquired": 434.1695,
+    "relief_m_shipped": 1674.6573,
+    "relief_m_reacquired": 1830.4705,
+    "elev_std_m_shipped": 612.7156,
+    "elev_std_m_reacquired": 612.788,
+    "slope_mean_deg_shipped": 13.3787,
+    "slope_mean_deg_reacquired": 13.7331
+   },
+   {
+    "site_id": "E006",
+    "elev_mean_m_shipped": 1703.1128,
+    "elev_mean_m_reacquired": 1703.5134,
+    "relief_m_shipped": 532.7094,
+    "relief_m_reacquired": 638.0986,
+    "elev_std_m_shipped": 157.2574,
+    "elev_std_m_reacquired": 157.2037,
+    "slope_mean_deg_shipped": 6.8587,
+    "slope_mean_deg_reacquired": 7.0395
+   },
+   {
+    "site_id": "E007",
+    "elev_mean_m_shipped": 172.7832,
+    "elev_mean_m_reacquired": 172.8311,
+    "relief_m_shipped": 177.7737,
+    "relief_m_reacquired": 226.0542,
+    "elev_std_m_shipped": 46.5519,
+    "elev_std_m_reacquired": 46.5799,
+    "slope_mean_deg_shipped": 4.7015,
+    "slope_mean_deg_reacquired": 4.9917
+   },
+   {
+    "site_id": "E008",
+    "elev_mean_m_shipped": 563.0037,
+    "elev_mean_m_reacquired": 563.1914,
+    "relief_m_shipped": 1474.553,
+    "relief_m_reacquired": 1806.5112,
+    "elev_std_m_shipped": 443.7911,
+    "elev_std_m_reacquired": 443.3771,
+    "slope_mean_deg_shipped": 13.2866,
+    "slope_mean_deg_reacquired": 13.4691
+   },
+   {
+    "site_id": "E009",
+    "elev_mean_m_shipped": 914.887,
+    "elev_mean_m_reacquired": 942.3848,
+    "relief_m_shipped": 1519.0514,
+    "relief_m_reacquired": 1917.9095,
+    "elev_std_m_shipped": 486.2379,
+    "elev_std_m_reacquired": 471.7322,
+    "slope_mean_deg_shipped": 20.2727,
+    "slope_mean_deg_reacquired": 18.2045
+   },
+   {
+    "site_id": "E010",
+    "elev_mean_m_shipped": 413.6142,
+    "elev_mean_m_reacquired": 413.6038,
+    "relief_m_shipped": 63.2844,
+    "relief_m_reacquired": 99.7747,
+    "elev_std_m_shipped": 15.2622,
+    "elev_std_m_reacquired": 15.2302,
+    "slope_mean_deg_shipped": 1.4544,
+    "slope_mean_deg_reacquired": 1.5199
+   },
+   {
+    "site_id": "E011",
+    "elev_mean_m_shipped": -69.0005,
+    "elev_mean_m_reacquired": -69.0055,
+    "relief_m_shipped": 20.8382,
+    "relief_m_reacquired": 36.146,
+    "elev_std_m_shipped": 5.195,
+    "elev_std_m_reacquired": 5.2044,
+    "slope_mean_deg_shipped": 0.8561,
+    "slope_mean_deg_reacquired": 0.9097
+   },
+   {
+    "site_id": "E012",
+    "elev_mean_m_shipped": 104.7763,
+    "elev_mean_m_reacquired": 104.8205,
+    "relief_m_shipped": 55.5952,
+    "relief_m_reacquired": 84.9809,
+    "elev_std_m_shipped": 14.926,
+    "elev_std_m_reacquired": 14.9355,
+    "slope_mean_deg_shipped": 1.1093,
+    "slope_mean_deg_reacquired": 1.1857
+   },
+   {
+    "site_id": "E013",
+    "elev_mean_m_shipped": 76.2948,
+    "elev_mean_m_reacquired": 73.7668,
+    "relief_m_shipped": 33.289,
+    "relief_m_reacquired": 47.2424,
+    "elev_std_m_shipped": 8.9676,
+    "elev_std_m_reacquired": 8.9094,
+    "slope_mean_deg_shipped": 0.6319,
+    "slope_mean_deg_reacquired": 0.9688
+   },
+   {
+    "site_id": "E014",
+    "elev_mean_m_shipped": 152.1409,
+    "elev_mean_m_reacquired": 150.8599,
+    "relief_m_shipped": 150.6087,
+    "relief_m_reacquired": 182.3739,
+    "elev_std_m_shipped": 38.6202,
+    "elev_std_m_reacquired": 38.5562,
+    "slope_mean_deg_shipped": 2.8169,
+    "slope_mean_deg_reacquired": 2.9065
+   },
+   {
+    "site_id": "E015",
+    "elev_mean_m_shipped": 120.345,
+    "elev_mean_m_reacquired": 117.02,
+    "relief_m_shipped": 52.4789,
+    "relief_m_reacquired": 94.6845,
+    "elev_std_m_shipped": 17.1767,
+    "elev_std_m_reacquired": 15.7677,
+    "slope_mean_deg_shipped": 1.0961,
+    "slope_mean_deg_reacquired": 1.2796
+   },
+   {
+    "site_id": "E016",
+    "elev_mean_m_shipped": 69.1067,
+    "elev_mean_m_reacquired": 69.0691,
+    "relief_m_shipped": 88.1387,
+    "relief_m_reacquired": 180.9357,
+    "elev_std_m_shipped": 25.2704,
+    "elev_std_m_reacquired": 25.1706,
+    "slope_mean_deg_shipped": 1.3266,
+    "slope_mean_deg_reacquired": 1.4724
+   },
+   {
+    "site_id": "E017",
+    "elev_mean_m_shipped": 634.5425,
+    "elev_mean_m_reacquired": 634.4606,
+    "relief_m_shipped": 88.0662,
+    "relief_m_reacquired": 136.3196,
+    "elev_std_m_shipped": 22.8984,
+    "elev_std_m_reacquired": 22.8339,
+    "slope_mean_deg_shipped": 1.5152,
+    "slope_mean_deg_reacquired": 1.5816
+   },
+   {
+    "site_id": "E018",
+    "elev_mean_m_shipped": 209.4811,
+    "elev_mean_m_reacquired": 209.4311,
+    "relief_m_shipped": 95.5652,
+    "relief_m_reacquired": 136.7836,
+    "elev_std_m_shipped": 29.3121,
+    "elev_std_m_reacquired": 29.3555,
+    "slope_mean_deg_shipped": 2.1216,
+    "slope_mean_deg_reacquired": 2.23
+   },
+   {
+    "site_id": "E019",
+    "elev_mean_m_shipped": -6.8893,
+    "elev_mean_m_reacquired": -6.9136,
+    "relief_m_shipped": 47.8794,
+    "relief_m_reacquired": 140.5712,
+    "elev_std_m_shipped": 14.0272,
+    "elev_std_m_reacquired": 13.9551,
+    "slope_mean_deg_shipped": 1.6061,
+    "slope_mean_deg_reacquired": 1.7548
+   },
+   {
+    "site_id": "E020",
+    "elev_mean_m_shipped": 38.1094,
+    "elev_mean_m_reacquired": 38.3584,
+    "relief_m_shipped": 209.7791,
+    "relief_m_reacquired": 218.1017,
+    "elev_std_m_shipped": 58.1472,
+    "elev_std_m_reacquired": 58.3086,
+    "slope_mean_deg_shipped": 2.303,
+    "slope_mean_deg_reacquired": 2.4329
+   },
+   {
+    "site_id": "E021",
+    "elev_mean_m_shipped": 628.2053,
+    "elev_mean_m_reacquired": 628.1067,
+    "relief_m_shipped": 235.0554,
+    "relief_m_reacquired": 421.342,
+    "elev_std_m_shipped": 62.2976,
+    "elev_std_m_reacquired": 62.2028,
+    "slope_mean_deg_shipped": 9.8115,
+    "slope_mean_deg_reacquired": 10.0259
+   },
+   {
+    "site_id": "E022",
+    "elev_mean_m_shipped": 1084.076,
+    "elev_mean_m_reacquired": 1084.5485,
+    "relief_m_shipped": 689.0556,
+    "relief_m_reacquired": 904.5032,
+    "elev_std_m_shipped": 170.9688,
+    "elev_std_m_reacquired": 171.0446,
+    "slope_mean_deg_shipped": 16.4746,
+    "slope_mean_deg_reacquired": 16.8559
+   },
+   {
+    "site_id": "E023",
+    "elev_mean_m_shipped": 290.2059,
+    "elev_mean_m_reacquired": 290.2063,
+    "relief_m_shipped": 27.1506,
+    "relief_m_reacquired": 55.1135,
+    "elev_std_m_shipped": 6.5409,
+    "elev_std_m_reacquired": 6.5699,
+    "slope_mean_deg_shipped": 2.4263,
+    "slope_mean_deg_reacquired": 2.6288
+   },
+   {
+    "site_id": "E024",
+    "elev_mean_m_shipped": 497.0859,
+    "elev_mean_m_reacquired": 497.1096,
+    "relief_m_shipped": 265.6952,
+    "relief_m_reacquired": 487.1526,
+    "elev_std_m_shipped": 60.8733,
+    "elev_std_m_reacquired": 60.854,
+    "slope_mean_deg_shipped": 6.6147,
+    "slope_mean_deg_reacquired": 6.9987
+   },
+   {
+    "site_id": "E025",
+    "elev_mean_m_shipped": 1119.6174,
+    "elev_mean_m_reacquired": 1119.6123,
+    "relief_m_shipped": 37.8419,
+    "relief_m_reacquired": 68.8676,
+    "elev_std_m_shipped": 8.9341,
+    "elev_std_m_reacquired": 8.935,
+    "slope_mean_deg_shipped": 2.2331,
+    "slope_mean_deg_reacquired": 2.5055
+   },
+   {
+    "site_id": "E026",
+    "elev_mean_m_shipped": 2248.4534,
+    "elev_mean_m_reacquired": 2248.6748,
+    "relief_m_shipped": 355.7625,
+    "relief_m_reacquired": 536.4788,
+    "elev_std_m_shipped": 86.4473,
+    "elev_std_m_reacquired": 86.1893,
+    "slope_mean_deg_shipped": 7.6069,
+    "slope_mean_deg_reacquired": 8.1288
+   },
+   {
+    "site_id": "E027",
+    "elev_mean_m_shipped": 198.2979,
+    "elev_mean_m_reacquired": 198.2883,
+    "relief_m_shipped": 26.7848,
+    "relief_m_reacquired": 45.7618,
+    "elev_std_m_shipped": 6.5977,
+    "elev_std_m_reacquired": 6.6064,
+    "slope_mean_deg_shipped": 0.9545,
+    "slope_mean_deg_reacquired": 1.0571
+   },
+   {
+    "site_id": "E028",
+    "elev_mean_m_shipped": 1142.8674,
+    "elev_mean_m_reacquired": 1142.8858,
+    "relief_m_shipped": 20.2676,
+    "relief_m_reacquired": 25.624,
+    "elev_std_m_shipped": 5.3053,
+    "elev_std_m_reacquired": 5.3046,
+    "slope_mean_deg_shipped": 0.3913,
+    "slope_mean_deg_reacquired": 0.4778
+   },
+   {
+    "site_id": "E029",
+    "elev_mean_m_shipped": 78.4209,
+    "elev_mean_m_reacquired": 78.4229,
+    "relief_m_shipped": 16.7317,
+    "relief_m_reacquired": 26.7976,
+    "elev_std_m_shipped": 4.298,
+    "elev_std_m_reacquired": 4.302,
+    "slope_mean_deg_shipped": 2.3755,
+    "slope_mean_deg_reacquired": 2.4822
+   },
+   {
+    "site_id": "E030",
+    "elev_mean_m_shipped": 317.8614,
+    "elev_mean_m_reacquired": 317.8712,
+    "relief_m_shipped": 54.6163,
+    "relief_m_reacquired": 74.7286,
+    "elev_std_m_shipped": 14.8711,
+    "elev_std_m_reacquired": 14.8459,
+    "slope_mean_deg_shipped": 1.9422,
+    "slope_mean_deg_reacquired": 2.0839
+   },
+   {
+    "site_id": "E031",
+    "elev_mean_m_shipped": 233.785,
+    "elev_mean_m_reacquired": 233.7922,
+    "relief_m_shipped": 117.5107,
+    "relief_m_reacquired": 166.5464,
+    "elev_std_m_shipped": 28.9627,
+    "elev_std_m_reacquired": 28.968,
+    "slope_mean_deg_shipped": 5.6836,
+    "slope_mean_deg_reacquired": 6.1663
+   },
+   {
+    "site_id": "E032",
+    "elev_mean_m_shipped": 1211.0868,
+    "elev_mean_m_reacquired": 1211.0881,
+    "relief_m_shipped": 23.7071,
+    "relief_m_reacquired": 34.7,
+    "elev_std_m_shipped": 6.5701,
+    "elev_std_m_reacquired": 6.5735,
+    "slope_mean_deg_shipped": 0.7173,
+    "slope_mean_deg_reacquired": 0.8398
+   },
+   {
+    "site_id": "E033",
+    "elev_mean_m_shipped": 3653.5,
+    "elev_mean_m_reacquired": 3653.5,
+    "relief_m_shipped": 0.0,
+    "relief_m_reacquired": 0.0,
+    "elev_std_m_shipped": 0.0,
+    "elev_std_m_reacquired": 0.0,
+    "slope_mean_deg_shipped": 0.0,
+    "slope_mean_deg_reacquired": 0.0
+   },
+   {
+    "site_id": "E034",
+    "elev_mean_m_shipped": 1284.6241,
+    "elev_mean_m_reacquired": 1284.6244,
+    "relief_m_shipped": 4.0826,
+    "relief_m_reacquired": 96.1476,
+    "elev_std_m_shipped": 3.1448,
+    "elev_std_m_reacquired": 3.1302,
+    "slope_mean_deg_shipped": 0.3929,
+    "slope_mean_deg_reacquired": 0.5098
+   },
+   {
+    "site_id": "E035",
+    "elev_mean_m_shipped": 95.9306,
+    "elev_mean_m_reacquired": 95.8826,
+    "relief_m_shipped": 806.6219,
+    "relief_m_reacquired": 956.0433,
+    "elev_std_m_shipped": 229.5767,
+    "elev_std_m_reacquired": 230.023,
+    "slope_mean_deg_shipped": 10.8577,
+    "slope_mean_deg_reacquired": 11.1158
+   },
+   {
+    "site_id": "E036",
+    "elev_mean_m_shipped": -122.6755,
+    "elev_mean_m_reacquired": -122.6846,
+    "relief_m_shipped": 27.7607,
+    "relief_m_reacquired": 47.5551,
+    "elev_std_m_shipped": 5.3876,
+    "elev_std_m_reacquired": 5.3473,
+    "slope_mean_deg_shipped": 0.3362,
+    "slope_mean_deg_reacquired": 0.4188
+   },
+   {
+    "site_id": "E037",
+    "elev_mean_m_shipped": 308.1705,
+    "elev_mean_m_reacquired": 308.3133,
+    "relief_m_shipped": 373.5009,
+    "relief_m_reacquired": 493.2719,
+    "elev_std_m_shipped": 87.667,
+    "elev_std_m_reacquired": 87.646,
+    "slope_mean_deg_shipped": 3.283,
+    "slope_mean_deg_reacquired": 3.3754
+   },
+   {
+    "site_id": "E038",
+    "elev_mean_m_shipped": 369.6028,
+    "elev_mean_m_reacquired": 369.4058,
+    "relief_m_shipped": 337.5668,
+    "relief_m_reacquired": 519.5371,
+    "elev_std_m_shipped": 83.9236,
+    "elev_std_m_reacquired": 83.8985,
+    "slope_mean_deg_shipped": 10.2694,
+    "slope_mean_deg_reacquired": 10.7533
+   },
+   {
+    "site_id": "E039",
+    "elev_mean_m_shipped": 484.6909,
+    "elev_mean_m_reacquired": 483.8901,
+    "relief_m_shipped": 540.4309,
+    "relief_m_reacquired": 804.6179,
+    "elev_std_m_shipped": 139.5151,
+    "elev_std_m_reacquired": 139.1975,
+    "slope_mean_deg_shipped": 11.3027,
+    "slope_mean_deg_reacquired": 12.1184
+   },
+   {
+    "site_id": "E040",
+    "elev_mean_m_shipped": 74.8173,
+    "elev_mean_m_reacquired": 74.7921,
+    "relief_m_shipped": 315.7191,
+    "relief_m_reacquired": 430.5467,
+    "elev_std_m_shipped": 80.1573,
+    "elev_std_m_reacquired": 80.2548,
+    "slope_mean_deg_shipped": 5.2877,
+    "slope_mean_deg_reacquired": 5.5343
+   },
+   {
+    "site_id": "E041",
+    "elev_mean_m_shipped": 2012.0058,
+    "elev_mean_m_reacquired": 2013.8984,
+    "relief_m_shipped": 2289.9808,
+    "relief_m_reacquired": 2869.7871,
+    "elev_std_m_shipped": 559.8265,
+    "elev_std_m_reacquired": 558.6435,
+    "slope_mean_deg_shipped": 14.8639,
+    "slope_mean_deg_reacquired": 15.1578
+   },
+   {
+    "site_id": "E042",
+    "elev_mean_m_shipped": 286.1526,
+    "elev_mean_m_reacquired": 286.9977,
+    "relief_m_shipped": 327.4798,
+    "relief_m_reacquired": 547.8313,
+    "elev_std_m_shipped": 71.0851,
+    "elev_std_m_reacquired": 70.6591,
+    "slope_mean_deg_shipped": 6.2922,
+    "slope_mean_deg_reacquired": 6.4038
+   },
+   {
+    "site_id": "E043",
+    "elev_mean_m_shipped": 2035.7868,
+    "elev_mean_m_reacquired": 2039.1565,
+    "relief_m_shipped": 1610.9041,
+    "relief_m_reacquired": 2044.2251,
+    "elev_std_m_shipped": 428.8154,
+    "elev_std_m_reacquired": 429.2324,
+    "slope_mean_deg_shipped": 15.1006,
+    "slope_mean_deg_reacquired": 15.3618
+   },
+   {
+    "site_id": "E044",
+    "elev_mean_m_shipped": 519.838,
+    "elev_mean_m_reacquired": 519.7671,
+    "relief_m_shipped": 389.3485,
+    "relief_m_reacquired": 482.0674,
+    "elev_std_m_shipped": 94.3464,
+    "elev_std_m_reacquired": 94.3507,
+    "slope_mean_deg_shipped": 5.2531,
+    "slope_mean_deg_reacquired": 5.3994
+   },
+   {
+    "site_id": "E045",
+    "elev_mean_m_shipped": 749.9697,
+    "elev_mean_m_reacquired": 750.0672,
+    "relief_m_shipped": 474.0444,
+    "relief_m_reacquired": 610.7168,
+    "elev_std_m_shipped": 143.4855,
+    "elev_std_m_reacquired": 143.5189,
+    "slope_mean_deg_shipped": 11.944,
+    "slope_mean_deg_reacquired": 12.5201
+   },
+   {
+    "site_id": "E046",
+    "elev_mean_m_shipped": 206.2002,
+    "elev_mean_m_reacquired": 204.4781,
+    "relief_m_shipped": 690.2294,
+    "relief_m_reacquired": 1059.2586,
+    "elev_std_m_shipped": 190.7593,
+    "elev_std_m_reacquired": 189.0301,
+    "slope_mean_deg_shipped": 7.1624,
+    "slope_mean_deg_reacquired": 7.2358
+   },
+   {
+    "site_id": "E047",
+    "elev_mean_m_shipped": 1192.8495,
+    "elev_mean_m_reacquired": 1193.6333,
+    "relief_m_shipped": 668.9914,
+    "relief_m_reacquired": 957.2775,
+    "elev_std_m_shipped": 180.4513,
+    "elev_std_m_reacquired": 179.8967,
+    "slope_mean_deg_shipped": 6.5,
+    "slope_mean_deg_reacquired": 6.5404
+   },
+   {
+    "site_id": "E048",
+    "elev_mean_m_shipped": 319.8755,
+    "elev_mean_m_reacquired": 310.6167,
+    "relief_m_shipped": 859.8312,
+    "relief_m_reacquired": 1042.5339,
+    "elev_std_m_shipped": 256.791,
+    "elev_std_m_reacquired": 258.516,
+    "slope_mean_deg_shipped": 12.2248,
+    "slope_mean_deg_reacquired": 12.0784
+   },
+   {
+    "site_id": "E049",
+    "elev_mean_m_shipped": 505.8418,
+    "elev_mean_m_reacquired": 505.6516,
+    "relief_m_shipped": 1297.5566,
+    "relief_m_reacquired": 1535.5871,
+    "elev_std_m_shipped": 347.2816,
+    "elev_std_m_reacquired": 346.9885,
+    "slope_mean_deg_shipped": 12.199,
+    "slope_mean_deg_reacquired": 12.5273
+   },
+   {
+    "site_id": "E050",
+    "elev_mean_m_shipped": 277.6593,
+    "elev_mean_m_reacquired": 278.1617,
+    "relief_m_shipped": 480.6283,
+    "relief_m_reacquired": 548.9695,
+    "elev_std_m_shipped": 133.821,
+    "elev_std_m_reacquired": 133.6751,
+    "slope_mean_deg_shipped": 8.2342,
+    "slope_mean_deg_reacquired": 8.3892
+   },
+   {
+    "site_id": "E051",
+    "elev_mean_m_shipped": 1677.1535,
+    "elev_mean_m_reacquired": 1669.1008,
+    "relief_m_shipped": 70.1858,
+    "relief_m_reacquired": 183.8909,
+    "elev_std_m_shipped": 18.895,
+    "elev_std_m_reacquired": 32.1515,
+    "slope_mean_deg_shipped": 1.7181,
+    "slope_mean_deg_reacquired": 1.6709
+   },
+   {
+    "site_id": "E052",
+    "elev_mean_m_shipped": 518.2369,
+    "elev_mean_m_reacquired": 518.2479,
+    "relief_m_shipped": 110.4154,
+    "relief_m_reacquired": 182.1797,
+    "elev_std_m_shipped": 26.7579,
+    "elev_std_m_reacquired": 26.767,
+    "slope_mean_deg_shipped": 5.4294,
+    "slope_mean_deg_reacquired": 5.7946
+   },
+   {
+    "site_id": "E053",
+    "elev_mean_m_shipped": 561.85,
+    "elev_mean_m_reacquired": 561.8943,
+    "relief_m_shipped": 71.2255,
+    "relief_m_reacquired": 140.3997,
+    "elev_std_m_shipped": 19.5902,
+    "elev_std_m_reacquired": 19.5772,
+    "slope_mean_deg_shipped": 1.8182,
+    "slope_mean_deg_reacquired": 1.8695
+   },
+   {
+    "site_id": "E054",
+    "elev_mean_m_shipped": 1109.2473,
+    "elev_mean_m_reacquired": 1109.0206,
+    "relief_m_shipped": 105.7548,
+    "relief_m_reacquired": 126.6787,
+    "elev_std_m_shipped": 30.2931,
+    "elev_std_m_reacquired": 30.219,
+    "slope_mean_deg_shipped": 0.9717,
+    "slope_mean_deg_reacquired": 1.0308
+   },
+   {
+    "site_id": "E055",
+    "elev_mean_m_shipped": 1445.8517,
+    "elev_mean_m_reacquired": 1444.6703,
+    "relief_m_shipped": 1668.5655,
+    "relief_m_reacquired": 2190.7637,
+    "elev_std_m_shipped": 413.2173,
+    "elev_std_m_reacquired": 412.8173,
+    "slope_mean_deg_shipped": 14.2517,
+    "slope_mean_deg_reacquired": 14.5519
+   },
+   {
+    "site_id": "E056",
+    "elev_mean_m_shipped": 4427.9096,
+    "elev_mean_m_reacquired": 4423.9961,
+    "relief_m_shipped": 2617.9669,
+    "relief_m_reacquired": 3278.8296,
+    "elev_std_m_shipped": 586.6118,
+    "elev_std_m_reacquired": 585.8475,
+    "slope_mean_deg_shipped": 19.658,
+    "slope_mean_deg_reacquired": 19.8733
+   },
+   {
+    "site_id": "E057",
+    "elev_mean_m_shipped": 102.2773,
+    "elev_mean_m_reacquired": 102.2398,
+    "relief_m_shipped": 30.639,
+    "relief_m_reacquired": 130.2005,
+    "elev_std_m_shipped": 9.5503,
+    "elev_std_m_reacquired": 9.5511,
+    "slope_mean_deg_shipped": 0.5726,
+    "slope_mean_deg_reacquired": 0.6024
+   },
+   {
+    "site_id": "E058",
+    "elev_mean_m_shipped": 15.415,
+    "elev_mean_m_reacquired": 15.4155,
+    "relief_m_shipped": 0.8734,
+    "relief_m_reacquired": 1.8556,
+    "elev_std_m_shipped": 0.2076,
+    "elev_std_m_reacquired": 0.2132,
+    "slope_mean_deg_shipped": 0.1135,
+    "slope_mean_deg_reacquired": 0.1715
+   },
+   {
+    "site_id": "E059",
+    "elev_mean_m_shipped": 554.5706,
+    "elev_mean_m_reacquired": 554.5312,
+    "relief_m_shipped": 55.6176,
+    "relief_m_reacquired": 79.9288,
+    "elev_std_m_shipped": 12.7998,
+    "elev_std_m_reacquired": 12.7801,
+    "slope_mean_deg_shipped": 0.5475,
+    "slope_mean_deg_reacquired": 0.5806
+   },
+   {
+    "site_id": "E060",
+    "elev_mean_m_shipped": 1306.6267,
+    "elev_mean_m_reacquired": 1306.7025,
+    "relief_m_shipped": 311.5345,
+    "relief_m_reacquired": 435.3972,
+    "elev_std_m_shipped": 86.1904,
+    "elev_std_m_reacquired": 86.1136,
+    "slope_mean_deg_shipped": 12.277,
+    "slope_mean_deg_reacquired": 12.6036
+   }
+  ],
+  "stats": {
+   "elev_mean_m": {
+    "n": 60,
+    "pearson_r": 1.0,
+    "regression_slope": 0.9999,
+    "median_rel_dev_pct": 0.03
+   },
+   "relief_m": {
+    "n": 59,
+    "pearson_r": 0.9957,
+    "regression_slope": 1.2196,
+    "median_rel_dev_pct": 43.09
+   },
+   "elev_std_m": {
+    "n": 59,
+    "pearson_r": 0.9999,
+    "regression_slope": 0.9954,
+    "median_rel_dev_pct": 0.15
+   },
+   "slope_mean_deg": {
+    "n": 59,
+    "pearson_r": 0.9983,
+    "regression_slope": 0.9972,
+    "median_rel_dev_pct": 4.71
+   }
+  },
+  "skipped": [],
+  "note": "re-acquired windows use the corpus centers (shipped center_lat/center_lon) and Copernicus GLO-30; deviations come from DEM source and slope-algorithm differences"
+ }
+}

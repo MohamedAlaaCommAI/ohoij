@@ -1,0 +1,8 @@
+{
+ "python": "3.11+",
+ "node": "20+",
+ "npm": "10+",
+ "verified": "2026-11-14 v1.1: pytest 22 passed (3.96 s); frontend build OK; expanded-pool run 87 targets in 633 s",
+ "seed": 20261114,
+ "note": "shipped results were produced with the versions above; see evidence/reproducibility/pytest_output.txt and the experiment summaries"
+}

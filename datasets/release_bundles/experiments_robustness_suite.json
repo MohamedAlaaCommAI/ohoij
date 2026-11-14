@@ -1,0 +1,42 @@
+{
+ "RAMS-R_noise2": {
+  "mean_tau": 0.6048022598870056,
+  "flips": 2
+ },
+ "RAMS-R_noise5": {
+  "mean_tau": 0.30536723163841806,
+  "flips": 1
+ },
+ "RAMS-R_noise10": {
+  "mean_tau": 0.22570621468926555,
+  "flips": 3
+ },
+ "RAMS-R_blank10": {
+  "mean_tau": 0.046045197740112995,
+  "flips": 12
+ },
+ "RAMS-R_blank30": {
+  "mean_tau": -0.002824858757062147,
+  "flips": 16
+ },
+ "PRISM-L_noise2": {
+  "mean_tau": 0.3091101694915254,
+  "flips": 0
+ },
+ "PRISM-L_noise5": {
+  "mean_tau": 0.2740819209039548,
+  "flips": 1
+ },
+ "PRISM-L_noise10": {
+  "mean_tau": 0.17951977401129943,
+  "flips": 2
+ },
+ "PRISM-L_blank10": {
+  "mean_tau": 0.05727401129943502,
+  "flips": 11
+ },
+ "PRISM-L_blank30": {
+  "mean_tau": 0.05007062146892655,
+  "flips": 15
+ }
+}

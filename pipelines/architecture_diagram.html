@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { margin: 0; }
+  body { margin: 0; padding: 24px; background: #ffffff; font-family: Georgia, 'Times New Roman', serif; width: 1080px; }
+  .canvas { width: 1080px; }
+  .layer { margin-bottom: 0; }
+  .row { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; max-width: 100%; }
+  .node { background: #EFF6FF; border: 1.6px solid #226b8f; border-radius: 8px; padding: 10px 14px;
+          font-size: 15px; color: #10314a; text-align: center; min-width: 120px; max-width: 240px; }
+  .node b { display: block; font-size: 16px; color: #0d2b40; }
+  .node.small { min-width: 100px; font-size: 13.5px; }
+  .phase { font-size: 13px; letter-spacing: 2.5px; color: #848a8d; text-transform: uppercase;
+           text-align: center; margin: 18px 0 8px; font-family: Arial, sans-serif; }
+  .channel { background: #F0FDF4; border-color: #43885a; }
+  .product { background: #FDF6EC; border-color: #8f743d; }
+  .dark { background: #42606f; color: #ffffff; border-color: #226b8f; }
+  .dark b { color: #ffffff; }
+  .arrows { display: flex; justify-content: center; gap: 220px; margin: 4px 0 2px; }
+  .arrow { width: 0; height: 26px; border-left: 2px solid #226b8f; position: relative; }
+  .arrow::after { content: ''; position: absolute; left: -5px; bottom: 0; border: 5px solid transparent;
+                  border-top: 7px solid #226b8f; }
+  .merge { border-top: 2px solid #226b8f; width: 620px; margin: 6px auto 0; position: relative; height: 14px; }
+  .merge::before { content: ''; position: absolute; left: 50%; top: 0; height: 14px; border-left: 2px solid #226b8f; }
+  .merge::after { content: ''; position: absolute; left: calc(50% - 5px); bottom: -7px;
+                  border: 5px solid transparent; border-top: 7px solid #226b8f; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <div class="phase">Layer 0 - Mission data &amp; harmonization</div>
+  <div class="row">
+    <div class="node"><b>Earth: Copernicus GLO-30</b>30.9 m posting, 60 sites</div>
+    <div class="node"><b>Moon: SLDEM2015 / LOLA</b>237 m posting, 35 sites</div>
+    <div class="node"><b>Mars: MOLA MEGDR + CTX</b>463 m posting, 40 sites</div>
+    <div class="node"><b>Ordinal layers</b>Kaguya MI mineralogy, crater counts, geologic ages</div>
+  </div>
+  <div class="arrows"><div class="arrow"></div><div class="arrow"></div></div>
+  <div class="phase">Layer 1 - Common feature contract</div>
+  <div class="row">
+    <div class="node small"><b>12 km windows</b>AEQD, quality flags</div>
+    <div class="node small"><b>46-feature schema</b>terrain, texture, PSD, variogram</div>
+    <div class="node small"><b>Comparability taxonomy</b>UNIVERSAL / wavelength-tagged / datum-dependent / body-gated</div>
+  </div>
+  <div class="arrows"><div class="arrow"></div></div>
+  <div class="phase">Layer 2 - Five evidence channels (each ablatable)</div>
+  <div class="row">
+    <div class="node channel"><b>C1 Regime</b>PRISM sqrt-JSD composition</div>
+    <div class="node channel"><b>C2 Profile</b>CALIPER chance-normalized percentiles</div>
+    <div class="node channel"><b>C3 Whitened</b>CALIPER/CAPER Mahalanobis</div>
+    <div class="node channel"><b>C4 Distribution</b>CAPER/ORCA W1 + GPD nulls</div>
+    <div class="node channel"><b>C5 Gated proxies</b>SAGE mineral / crater / age</div>
+  </div>
+  <div class="arrows"><div class="arrow"></div><div class="arrow"></div></div>
+  <div class="phase">Layer 3 - Chance-calibrated fusion</div>
+  <div class="row">
+    <div class="node"><b>Chance null per channel</b>pool RMS random-pair distance</div>
+    <div class="node"><b>Weights + reliability</b>complementarity, coverage, posting factor</div>
+    <div class="node"><b>Fused distance D</b>D = 1 means "random terrestrial pair"</div>
+  </div>
+  <div class="merge"></div>
+  <div class="phase">Layer 4 - Decision products</div>
+  <div class="row">
+    <div class="node product"><b>3 ranking arms</b>full / typicality / terrain-minimal</div>
+    <div class="node product"><b>Agreement Navigator</b>Jaccard-weighted Borda consensus</div>
+    <div class="node product"><b>Jackknife posterior</b>deterministic 60-fold re-ranking</div>
+    <div class="node product"><b>Decision plane</b>similarity S x suitability H, never mixed</div>
+    <div class="node product"><b>Portfolio + explanations</b>channel shares, per-pair evidence</div>
+  </div>
+  <div class="arrows"><div class="arrow"></div></div>
+  <div class="phase">Layer 5 - Delivery</div>
+  <div class="row">
+    <div class="node dark"><b>AnalogAtlas frontend</b>10-stage scientific journey, provenance banner, CSV export</div>
+    <div class="node dark"><b>Artifacts</b>rankings, posteriors, ablations, robustness, runtime</div>
+  </div>
+</div>
+</body>
+</html>

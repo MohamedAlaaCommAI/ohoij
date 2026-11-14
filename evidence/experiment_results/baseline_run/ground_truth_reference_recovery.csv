@@ -1,0 +1,9 @@
+pair,target,candidate,meridian_rank,pool_size,reference,recovered_top5,recovered_top10
+L018_E056_kilimanjaro,L018,E056,1,60,program consensus (PRISM/CAPER rank 1; CALIPER rank 2),True,True
+L022_E007_haughton,L022,E007,1,60,published exploration analog (CALIPER rank 1),True,True
+M002_E008_mcmurdo,M002,E008,1,60,CAPER Experiment B rank 1,True,True
+M001_E002_atacama,M001,E002,13,60,SAGE Experiment B1 rank 1,False,False
+M001_E007_haughton,M001,E007,1,60,CALIPER Experiment B rank 1,True,True
+L001_E049_ellesmere,L001,E049,1,60,CALIPER Experiment B rank 1,True,True
+L002_E007_haughton,L002,E007,6,60,cratered mare geometry,False,True
+M015_E009_massif,M015,E009,26,60,SAGE L018 top-1 analog reference,False,False

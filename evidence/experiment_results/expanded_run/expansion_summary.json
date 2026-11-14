@@ -1,0 +1,33 @@
+{
+ "run": "meridian_expanded_v1.1",
+ "pool_size": 529,
+ "n_targets": 87,
+ "runtime_s": 632.9,
+ "s_per_target": 7.275,
+ "feature_support_expanded_rows": [
+  "relief_m",
+  "slope_median_deg",
+  "slope_p90_deg",
+  "rough_rms_150m",
+  "slope_hist_00..15"
+ ],
+ "excluded_by_design": [
+  "hypsometric_integral (definition mismatch)",
+  "all further core features (charged at chance per admission)",
+  "C5 gated proxies (EMIT classes not calibrated to Kaguya maficity)"
+ ],
+ "recalibration": "pool state (scales, profiles, chance constants, whitening, weights) recomputed on the 529-site expanded pool; engine math unchanged",
+ "posterior": "delete-1 jackknife not run on the expanded pool (529 folds; baseline posteriors remain the validated uncertainty capability)",
+ "fusion_weights_expanded_pool": {
+  "regime": 0.12506184449166302,
+  "profile": 0.14617422165942334,
+  "whitened": 0.14617422165942334,
+  "distribution": 0.5825897121894902
+ },
+ "top1_counts": {
+  "mars": "E053",
+  "moon": "E040"
+ },
+ "integration_note": "v1.1 expanded survey-pool integration; dataset provenance: references/DATA_PROVENANCE.csv",
+ "pool_expanded_windows": 481
+}

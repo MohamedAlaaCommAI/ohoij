@@ -1,0 +1,14 @@
+reference_class,reference,linked_site,quantity,source,provenance_label,footprint_note
+MOON_SAMPLE,Apollo 11 soil 10084,L002 Tranquility Base,bulk soil FeO wt%,"Lunar Sourcebook (Heiken, Vaniman & French 1991) Table 7.16",REPORT_BASED_CITATION,point station sample vs 12-km window mean; footprint mismatch documented
+MOON_SAMPLE,Apollo 12 soil 12001,L003 Apollo 12 / Surveyor 3,bulk soil FeO wt%,Lunar Sourcebook Table 7.16,REPORT_BASED_CITATION,footprint mismatch documented
+MOON_SAMPLE,Apollo 14 soil 14163,L004 Fra Mauro,bulk soil FeO wt%,Lunar Sourcebook Table 7.16,REPORT_BASED_CITATION,footprint mismatch documented
+MOON_SAMPLE,Apollo 15 soils 15221/15601,L005 Hadley-Apennine,bulk soil FeO wt%,Lunar Sourcebook Table 7.16,REPORT_BASED_CITATION,window brackets mare-plain and Apennine-front soils (ORCA report documents the mixture)
+MOON_SAMPLE,Apollo 16 soil 67461,L006 Descartes,bulk soil FeO wt%,Lunar Sourcebook Table 7.16,REPORT_BASED_CITATION,footprint mismatch documented
+MOON_SAMPLE,Apollo 17 soils 76501/78221,L001 Taurus-Littrow,bulk soil FeO wt%,Lunar Sourcebook Table 7.16,REPORT_BASED_CITATION,footprint mismatch documented
+MISSION_ELEVATION,"Gale landing elevation -4,500.971 m",M002 Gale,landing-point elevation,"REMS traverse meteorology paper, Remote Sensing 17(3):368, 2025",REPORT_BASED_CITATION,12-km MOLA window mean vs landing point
+MISSION_ELEVATION,"Jezero landing-area elevation ~ -2,600 m class",M001 Jezero,landing-area elevation,Mars 2020 mission documentation; Stack et al. 2020,REPORT_BASED_CITATION,approximate class reference
+MISSION_ELEVATION,"Chang'e 4 landing elevation ~ -5,926 m",L008 Von Karman,landing-point elevation,CNSA mission documentation / published DEM studies,REPORT_BASED_CITATION,"window mean agrees within meters (this release, recomputed)"
+MISSION_ELEVATION,"Chang'e 3 landing elevation ~ -2,632 m",L007 Chang'e 3,landing-point elevation,CNSA mission documentation / published DEM studies,REPORT_BASED_CITATION,"window mean agrees within meters (this release, recomputed)"
+INSTRUMENT,PIXL / SHERLOC / SuperCam / RIMFAX / MEDA,M001-M005,in-situ chemistry/mineralogy/terrain,Mars 2020 instrument suites (PDS),CATALOGED_ACQUISITION_ROUTE,cataloged as acquisition routes; not fabricated into numbers
+INSTRUMENT,"CheMin Rocknest mineralogy (plagioclase ~An57, Fe-forsterite ~Fo62)",M002 Gale,lab mineralogy,Bish et al. 2013,REPORT_BASED_CITATION,reference chemistry for Gale
+ATMOSPHERE,REMS landing-season mean pressure ~740 Pa,M002 Gale,surface pressure,Gomez-Elvira et al. 2014,REPORT_BASED_CITATION,context only
