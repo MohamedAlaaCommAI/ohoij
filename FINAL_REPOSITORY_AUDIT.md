@@ -21,7 +21,7 @@ final tree (scripts in the build toolchain: `build_repo.py`, `gen_provenance.py`
 | `documentation/` | 8 | architecture, methodology, mathematical model, algorithm, data provenance, validation, challenge alignment, reproducibility |
 | `.github/` | 1 | CI workflow (`tests.yml`: Python suite + frontend build) |
 
-**Total: 160 files, 13.53 MB** (excluding `node_modules/`, `frontend/dist/`, local run
+**Total: 161 tracked files, 13.54 MB** (excluding `node_modules/`, `frontend/dist/`, local run
 outputs `meridian/runs*/` — all covered by `.gitignore`). Source code: 3,631 lines of
 Python (engine + pipelines), 1,891 lines of TypeScript/TSX.
 
