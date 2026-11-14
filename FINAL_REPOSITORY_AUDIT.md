@@ -11,7 +11,7 @@ final tree (scripts in the build toolchain: `build_repo.py`, `gen_provenance.py`
 
 | Path | Files | Contents |
 |---|---|---|
-| root | 6 | `README.md`, `HOW_TO_RUN.md`, `FINAL_REPOSITORY_AUDIT.md`, `CITATION.cff`, `LICENSE`, `requirements.txt`, `.gitignore` |
+| root | 7 | `README.md`, `HOW_TO_RUN.md`, `FINAL_REPOSITORY_AUDIT.md`, `CITATION.cff`, `LICENSE`, `requirements.txt`, `.gitignore` |
 | `meridian/` | 50 | MERIDIAN engine (12 modules), 2 runners, 22-test suite, packaged `data/` (29 files, 1.94 MB) |
 | `frontend/` | 35 | React 18 + TS + Vite 5 app, screenshots, `dist/` production build (untracked; rebuilt by CI/local) |
 | `pipelines/` | 8 | acquisition (`enumerate_drive`, `download_*`), regeneration (`gen_frontend_data`, `make_figures`, `update_feature_dictionary`), architecture diagram |
