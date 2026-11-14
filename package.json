@@ -1,0 +1,9 @@
+{
+  "name": "analogatlas",
+  "version": "1.1.0",
+  "private": true,
+  "description": "AnalogAtlas — MERIDIAN planetary analog discovery platform. Root deploy wrapper: pins Vercel/Node tooling to build the React demo in frontend/; the Python engine (meridian/) is an offline CLI and is not deployed.",
+  "scripts": {
+    "build": "cd frontend && npm install --no-audit --no-fund && npm run build"
+  }
+}
