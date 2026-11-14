@@ -1,0 +1,22 @@
+{
+ "L018": {
+  "ramsR_rank_of_twin": 1,
+  "prismL_rank_of_twin": 1,
+  "pool_size": 61
+ },
+ "M001": {
+  "ramsR_rank_of_twin": 2,
+  "prismL_rank_of_twin": 2,
+  "pool_size": 61
+ },
+ "L015": {
+  "ramsR_rank_of_twin": 1,
+  "prismL_rank_of_twin": 60,
+  "pool_size": 61
+ },
+ "M002": {
+  "ramsR_rank_of_twin": 1,
+  "prismL_rank_of_twin": 61,
+  "pool_size": 61
+ }
+}

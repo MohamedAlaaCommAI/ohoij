@@ -1,0 +1,10 @@
+dataset,original_source,verifiable_acquisition_channel,drive_id_prefix,final_use
+Earth terrain,Copernicus GLO-30 (ESA),Release + planetarycomputer.microsoft.com (re-acquisition),1j0mPElrjs8HLs0mPr5FREjHL1WjlU0U6,"Earth pool, all rankings"
+Moon terrain,SLDEM2015 / LDEM-128 / LOLA (JAXA/NASA),Release; pds-imaging.jpl.nasa.gov; darts.is.jaxa.jp,10lT--4-2uGXEHZ39OKv_Md_LQTJBNPxa,Lunar targets
+Mars terrain,MOLA MEGDR + MRO CTX DTMs (NASA),Release; pds-imaging.jpl.nasa.gov,1rnrXDDQI8LVcYTCuIyy4c8GMHm3TxKW4,Mars targets
+Lunar mineralogy,Kaguya MI (JAXA SELENE),Release; darts.is.jaxa.jp,1nI-xRZideYH2MCuMwegzpdxnUj4IhHxg,C5 gated proxies
+Mars geology,USGS Tanaka 2014 / Fortezzo 2020,Release; astrogeology.usgs.gov,1u88qYBs59runGovEGRffwcIDH0NV6JvO,C5 gated proxies
+Crater record,Robbins Lunar 2018 / Mars 2012,Release; astrogeology.usgs.gov,1GsetxaTqMIE99EWPlnwNBYXDXGjyZtWq,"C5, Moon-Mars gated"
+Earth spectral indices,Sentinel-2 (ESA Copernicus),Release; copernicus.eu portals,1L7a5bpEZBdEYvlUNvQJ6gVliBE-Fk9ba,C5 Earth side
+Earth thermal,Landsat LST (USGS/NASA),Release; earthexplorer.usgs.gov,1rB3UtOgIOGp0_vvW0v38sxXvEUcKXLkV,H index stream
+Moon ice favorability,LOLA/Diviner PSR summaries (NASA),Release; pds-imaging.jpl.nasa.gov,16lxy8Fk3FGis0he0Im2BwsOm_VNmSwin,H index stream

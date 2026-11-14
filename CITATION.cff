@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "AnalogAtlas: a reproducible planetary analog discovery platform for candidate Moon base locations and Mars sites"
+message: >-
+  If you use AnalogAtlas or the MERIDIAN engine in your work, please cite this
+  repository together with the upstream mission datasets listed in
+  references/DATA_PROVENANCE.csv.
+type: software
+authors:
+  - name: AnalogAtlas Team
+    website: "https://www.spaceappschallenge.org/2026/challenges/permanent-moon-base-locations-and-mars/"
+version: 1.1.0
+date-released: "2026-11-14"
+license: MIT
+abstract: >-
+  AnalogAtlas identifies and ranks terrestrial environments that analog candidate
+  permanent lunar base locations and Mars sites using multi-domain scientific
+  evidence. The MERIDIAN engine ranks a measured 60-site Earth pool against 75
+  lunar and Martian candidates (v1.1 expanded pool: 529 Earth windows, 87 targets)
+  using five chance-calibrated evidence channels with pairwise comparability
+  admission, deterministic delete-1 jackknife posteriors, a three-arm agreement
+  navigator, and a similarity-by-suitability decision plane. All results are
+  regenerable from the shipped datasets (seed 20261114); data provenance is
+  documented per dataset with verified NASA and external source references.
+keywords:
+  - planetary science
+  - planetary analogues
+  - Mars
+  - Moon
+  - Earth observation
+  - remote sensing
+  - scientific computing
+  - geospatial analysis
+  - NASA Space Apps Challenge 2026
+notes: >-
+  Authorship is recorded as the collective "AnalogAtlas Team" because individual
+  team-member names and ORCIDs were not available at repository build time; no
+  names, affiliations or contact information are invented.

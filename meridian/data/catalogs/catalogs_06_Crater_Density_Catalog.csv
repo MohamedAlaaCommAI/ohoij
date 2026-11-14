@@ -1,0 +1,136 @@
+body,site_id,site_name,lat,lon,craters_ge1km_in_1.5deg_window,max_diameter_km,crater_density_per_10000_km2,source,log10_crater_density
+Moon,L001,Taurus-Littrow (Apollo 17),20.19,30.77,20,21.64,102.999,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.0128330082334234
+Moon,L002,Tranquility Base (Apollo 11),0.674,23.473,22,2.97,106.345,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.0267170755884747
+Moon,L003,Apollo 12 / Surveyor 3,-3.012,-23.422,17,2.42,82.283,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.9153101174866407
+Moon,L004,Fra Mauro (Apollo 14),-3.645,-17.472,82,4.31,397.152,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.5989567539350804
+Moon,L005,Hadley-Apennine (Apollo 15),26.132,3.634,14,4.38,75.374,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.8772215633258154
+Moon,L006,Descartes (Apollo 16),-8.973,15.501,57,4.56,278.924,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.4454858847182788
+Moon,L007,Chang'e 3 / Yutu,44.121,-19.51,6,2.8,40.399,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.6063706151141464
+Moon,L008,Von Kármán (Chang'e 4),-45.457,177.588,7,1.57,48.236,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.6833712864879429
+Moon,L009,Chang'e 5 / Rümker,43.06,-51.92,4,6.35,26.462,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.422622665102388
+Moon,L010,Chang'e 6 / Apollo crater,-42.1,-153.8,22,3.06,143.316,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.156294678351385
+Moon,L011,Shackleton Crater,-89.85,0.0,0,0.0,0.0,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),
+Moon,L012,Haworth Crater,-86.8,-4.5,7,54.76,606.121,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.78255933107506
+Moon,L013,Cabeus Crater,-84.9,-35.5,7,5.97,380.616,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.580487040823457
+Moon,L014,Faustini Crater,-87.3,77.0,2,3.29,205.217,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.3122133345118203
+Moon,L015,Nobile Crater,-85.2,52.8,8,77.01,462.107,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.664742547264318
+Moon,L016,de Gerlache Crater,-88.5,-3.7,3,1.66,553.943,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.743465078701278
+Moon,L017,Malapert Massif,-85.8,0.7,7,2.43,461.98,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.6646231745222515
+Moon,L018,Mons Mouton,-85.7,5.0,8,5.27,515.721,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.7124148161040815
+Moon,L019,Amundsen Crater,-84.5,82.8,0,0.0,0.0,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),
+Moon,L020,Shoemaker Crater,-88.1,44.9,1,1.69,145.785,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.163712841181165
+Moon,L021,Peary Crater (north pole),88.6,33.0,3,3.71,593.502,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.7734221867910316
+Moon,L022,Aristarchus,23.73,-47.49,1,39.16,5.28,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),0.7226339225338123
+Moon,L023,Copernicus,9.62,-20.08,4,93.02,19.61,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.292477593667784
+Moon,L024,Tycho,-43.31,-11.36,2,83.23,13.285,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.1233615587462964
+Moon,L025,Sinus Iridum,44.1,-31.5,3,249.84,20.192,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.3051793375640404
+Moon,L026,Mare Serenitatis,28.0,17.5,11,4.2,60.217,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.7797191152434977
+Moon,L027,Reiner Gamma,7.5,-59.0,12,1.94,58.503,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.767178137023028
+Moon,L028,Rima Bode,13.3,3.6,3,1.15,14.9,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.173186268412274
+Moon,L029,Sulpicius Gallus,19.6,11.4,20,11.56,102.616,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.011215081730543
+Moon,L030,Vallis Schröteri,26.2,-49.3,35,4.16,188.544,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.275412716490499
+Moon,L031,South Pole-Aitken center,-53.0,-169.0,52,6.09,417.641,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.620803126966702
+Moon,L032,Mare Orientale,-19.0,-94.0,25,2.46,127.801,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.1065342520444688
+Moon,L033,Gassendi,-17.55,-39.96,23,109.83,116.598,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.0666911010541
+Moon,L034,Ina (D-Caldera),18.66,5.3,37,2.96,188.763,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),2.275916870944128
+Moon,L035,Marius Hills,13.9,-57.5,11,3.24,54.773,Robbins 2018 Moon Crater Database v1 (USGS/PDS4; diameters km),1.738566528545448
+Mars,M001,Jezero Crater,18.47,77.69,18,47.52,24.006,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3803198017626408
+Mars,M002,Gale Crater,-5.4,137.85,12,154.08,15.247,Robbins & Hynek 2012 Mars crater database (>=1 km),1.1831844002982153
+Mars,M003,Mawrth Vallis,24.0,-19.1,33,14.68,45.694,Robbins & Hynek 2012 Mars crater database (>=1 km),1.6598591773573055
+Mars,M004,Nili Fossae,22.0,74.5,30,54.07,40.929,Robbins & Hynek 2012 Mars crater database (>=1 km),1.6120311338515407
+Mars,M005,Oxia Planum,18.2,-24.3,40,21.28,53.263,Robbins & Hynek 2012 Mars crater database (>=1 km),1.7264256241148082
+Mars,M006,Eberswalde Crater,-23.86,-33.53,15,53.94,20.748,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3169762393215474
+Mars,M007,Gusev Crater,-14.64,175.48,26,158.12,33.993,Robbins & Hynek 2012 Mars crater database (>=1 km),1.53138949426685
+Mars,M008,Meridiani Planum,-1.95,-5.53,82,21.85,103.787,Robbins & Hynek 2012 Mars crater database (>=1 km),2.01614295869704
+Mars,M009,Hellas Planitia floor,-42.4,70.5,3,1.37,5.139,Robbins & Hynek 2012 Mars crater database (>=1 km),0.7108786176851729
+Mars,M010,Argyre Planitia,-50.0,-16.0,26,21.79,51.166,Robbins & Hynek 2012 Mars crater database (>=1 km),1.708981466496654
+Mars,M011,Candor Chasma,-6.5,-70.0,1,6.85,1.273,Robbins & Hynek 2012 Mars crater database (>=1 km),0.10482840365365537
+Mars,M012,Melas Chasma,-10.4,-74.2,2,8.39,2.572,Robbins & Hynek 2012 Mars crater database (>=1 km),0.41027096425218446
+Mars,M013,Hebes Chasma,-1.1,-76.2,0,0.0,0.0,Robbins & Hynek 2012 Mars crater database (>=1 km),
+Mars,M014,Ius Chasma,-7.8,-85.7,6,9.91,7.661,Robbins & Hynek 2012 Mars crater database (>=1 km),0.8842854623396752
+Mars,M015,Olympus Mons,18.65,-133.8,0,0.0,0.0,Robbins & Hynek 2012 Mars crater database (>=1 km),
+Mars,M016,Ascraeus Mons,11.8,-104.5,2,1.88,2.585,Robbins & Hynek 2012 Mars crater database (>=1 km),0.4124605474299613
+Mars,M017,Pavonis Mons,0.8,-113.0,10,4.16,12.651,Robbins & Hynek 2012 Mars crater database (>=1 km),1.1021248557345258
+Mars,M018,Arsia Mons,-8.35,-120.1,4,1.34,5.114,Robbins & Hynek 2012 Mars crater database (>=1 km),0.7087607236903166
+Mars,M019,Elysium Mons,25.02,147.21,7,6.63,9.772,Robbins & Hynek 2012 Mars crater database (>=1 km),0.9899834583013991
+Mars,M020,Cerberus Fossae,6.8,158.0,5,4.34,6.37,Robbins & Hynek 2012 Mars crater database (>=1 km),0.8041394323353505
+Mars,M021,Athabasca Valles,8.5,150.0,13,9.86,16.627,Robbins & Hynek 2012 Mars crater database (>=1 km),1.2208138967854907
+Mars,M022,Utopia Planitia (Zhurong),25.1,109.9,12,17.24,16.762,Robbins & Hynek 2012 Mars crater database (>=1 km),1.224325836319485
+Mars,M023,Arcadia Planitia,45.0,-160.0,1,4.95,1.789,Robbins & Hynek 2012 Mars crater database (>=1 km),0.25261034056737297
+Mars,M024,North Polar Layered Deposits,85.0,0.0,0,0.0,0.0,Robbins & Hynek 2012 Mars crater database (>=1 km),
+Mars,M025,South Polar Layered Deposits,-86.0,0.0,0,0.0,0.0,Robbins & Hynek 2012 Mars crater database (>=1 km),
+Mars,M026,Chasma Boreale,83.0,0.0,0,0.0,0.0,Robbins & Hynek 2012 Mars crater database (>=1 km),
+Mars,M027,Korolev Crater,72.8,164.6,1,82.02,4.278,Robbins & Hynek 2012 Mars crater database (>=1 km),0.6312407802355091
+Mars,M028,Ares Vallis,10.8,-27.0,25,18.8,32.194,Robbins & Hynek 2012 Mars crater database (>=1 km),1.5077749397177287
+Mars,M029,Chryse Planitia (Viking 1),22.69,-48.22,15,8.01,20.566,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3131498314684944
+Mars,M030,Holden Crater,-26.0,-34.0,15,152.66,21.111,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3245088057470578
+Mars,M031,Nili Patera dunes,-8.8,67.3,35,35.26,44.801,Robbins & Hynek 2012 Mars crater database (>=1 km),1.6512877079632096
+Mars,M032,Proctor Crater dunes,-47.9,30.0,11,167.33,20.755,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3171227377145382
+Mars,M033,Medusae Fossae,-3.0,-160.0,3,5.26,3.8,Robbins & Hynek 2012 Mars crater database (>=1 km),0.5797835966168101
+Mars,M034,InSight Homestead Hollow,4.5,135.62,15,5.44,19.033,Robbins & Hynek 2012 Mars crater database (>=1 km),1.279507247601757
+Mars,M035,Uzboi Vallis,-28.6,32.0,24,19.53,34.578,Robbins & Hynek 2012 Mars crater database (>=1 km),1.5387998699649998
+Mars,M036,Dao Vallis,-8.6,-86.8,32,13.33,40.939,Robbins & Hynek 2012 Mars crater database (>=1 km),1.612137230124581
+Mars,M037,Reull Vallis,-42.0,-96.0,14,48.84,23.83,Robbins & Hynek 2012 Mars crater database (>=1 km),1.3771240423464561
+Mars,M038,Nereidum Montes,-39.9,-45.0,11,13.87,18.138,Robbins & Hynek 2012 Mars crater database (>=1 km),1.2585893975614608
+Mars,M039,Nilosyrtis Mensae,35.0,65.0,4,6.42,6.177,Robbins & Hynek 2012 Mars crater database (>=1 km),0.7907776013376938
+Mars,M040,Noctis Labyrinthus,-6.5,-97.4,10,3.89,12.731,Robbins & Hynek 2012 Mars crater database (>=1 km),1.1048625181410774
+Earth,E001,Jiangjia Gully,26.38,103.14,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E002,Atacama - Yungay,-24.08,-69.09,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E003,Atacama - Salar Grande,-20.9,-70.05,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E004,Mojave - Kelso Dunes,34.9,-115.72,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E005,Death Valley - Badwater,36.23,-116.77,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E006,Lunar Crater Volcanic Field,38.34,-115.95,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E007,Haughton Crater,75.37,-89.68,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E008,Taylor Valley,-77.7,163.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E009,Don Juan Pond,-77.56,161.15,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E010,Great Sand Sea,25.5,25.75,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E011,Qattara Depression,29.7,27.2,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E012,White Desert (Farafra),27.15,28.35,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E013,Farafra Oasis,27.06,27.98,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E014,Bahariya Oasis,28.35,28.86,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E015,Dakhla Oasis,25.5,29.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E016,Kharga Oasis,25.45,30.55,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E017,Gilf Kebir Plateau,23.4,25.5,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E018,Black Desert,28.15,28.55,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E019,Siwa Oasis,29.2,25.52,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E020,Wadi El-Hitan,29.1,30.3,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E021,Namib Sand Sea,-24.75,15.3,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E022,Wadi Rum,29.58,35.42,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E023,Rub' al Khali,19.5,50.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E024,Negev - Arava,30.6,34.9,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E025,Taklamakan,39.0,83.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E026,Gobi Gurvansaikhan,43.55,103.9,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E027,Thar Desert,27.1,71.5,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E028,Kalahari,-23.8,22.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E029,Simpson Desert,-24.8,138.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E030,Great Victoria Desert,-28.5,128.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E031,Pilbara,-21.5,116.5,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E032,White Sands,32.91,-106.35,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E033,Salar de Uyuni,-20.2,-67.5,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E034,Bonneville Salt Flats,40.73,-113.9,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E035,Lake Assal,11.75,42.4,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E036,Dallol (Danakil),14.24,40.3,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E037,Erta Ale,13.6,40.67,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E038,Rio Tinto,37.7,-6.55,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E039,Tabernas Desert,37.05,-2.45,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E040,Cabo de Gata,36.8,-2.2,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E041,Teide (Tenerife),28.3,-16.6,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E042,Lanzarote,29.0,-13.7,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E043,Mount Etna,37.75,14.99,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E044,Krafla - Myvatn,65.7,-16.75,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E045,Landmannalaugar,63.98,-19.06,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E046,Skaftafell (Vatnajökull),64.02,-16.97,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E047,Katla - Myrdalsjökull,63.6,-19.1,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E048,Adventdalen (Svalbard),78.2,15.6,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E049,Axel Heiberg,79.45,-90.7,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E050,Kangerlussuaq,67.05,-50.7,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E051,Meteor Crater (Barringer),35.03,-111.02,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E052,Ries Crater,48.85,10.87,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E053,Lonar Crater,19.98,76.51,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E054,Tswaing Crater,-25.4,28.08,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E055,Ol Doinyo Lengai,-2.76,35.91,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E056,Kilimanjaro ice,-3.07,37.35,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E057,Pali Aike,-52.0,-69.5,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E058,Chott el Jerid,33.7,8.4,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E059,Dasht-e Lut,30.6,59.0,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",
+Earth,E060,Badain Jaran,39.8,102.4,0,0.0,0.0,"Earth Impact Database confirmed list (partial transcription, 64 craters; see report)",

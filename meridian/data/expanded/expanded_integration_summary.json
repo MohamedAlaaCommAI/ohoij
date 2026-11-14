@@ -1,0 +1,33 @@
+{
+ "source_build_date": "2026-10-09T18:19:51+00:00",
+ "n_locations_source_build": 570,
+ "n_expanded_pool_earth": 529,
+ "n_baseline_pool_earth": 60,
+ "n_earth_windows_integrated": 469,
+ "n_targets_integrated": 12,
+ "n_excluded": 89,
+ "n_env_context_rows": 570,
+ "integrated_scalar_features": [
+  "relief_m",
+  "slope_median_deg",
+  "slope_p90_deg",
+  "rough_rms_150m"
+ ],
+ "integrated_distribution_features": [
+  "slope_hist_00..15 (weighted rebin 90x1deg -> 16x2.8125deg [0,45))"
+ ],
+ "excluded_by_design": [
+  "hypsometric_integral (definition mismatch: source-build dimensionless vs our datum-referenced midpoint)",
+  "all other core features (not provided by the source build; admission charges chance)",
+  "C5 gated proxies (EMIT classes not calibrated to Kaguya maficity)"
+ ],
+ "calibration_named_near_pairs": 9,
+ "calibration_median_rel_delta_within_60km": {
+  "rel_delta_relief_m": 0.057,
+  "rel_delta_slope_median_deg": 0.125,
+  "rel_delta_slope_p90_deg": 0.098,
+  "rel_delta_rough_rms_150m": 0.623
+ },
+ "slope_gt45_max_fraction": 0.1516437582187911,
+ "note": "Expanded windows use the same Copernicus GLO-30 source and 12 km windows as the baseline Earth pool; deltas for near pairs therefore measure window-center offset and resampling, not source mismatch."
+}

@@ -1,0 +1,93 @@
+{
+ "reference_recovery": [
+  {
+   "pair": "L018_E056_kilimanjaro",
+   "target": "L018",
+   "candidate": "E056",
+   "meridian_rank": 1,
+   "pool_size": 60,
+   "reference": "program consensus (PRISM/CAPER rank 1; CALIPER rank 2)",
+   "recovered_top5": true,
+   "recovered_top10": true
+  },
+  {
+   "pair": "L022_E007_haughton",
+   "target": "L022",
+   "candidate": "E007",
+   "meridian_rank": 1,
+   "pool_size": 60,
+   "reference": "published exploration analog (CALIPER rank 1)",
+   "recovered_top5": true,
+   "recovered_top10": true
+  },
+  {
+   "pair": "M002_E008_mcmurdo",
+   "target": "M002",
+   "candidate": "E008",
+   "meridian_rank": 1,
+   "pool_size": 60,
+   "reference": "CAPER Experiment B rank 1",
+   "recovered_top5": true,
+   "recovered_top10": true
+  },
+  {
+   "pair": "M001_E002_atacama",
+   "target": "M001",
+   "candidate": "E002",
+   "meridian_rank": 13,
+   "pool_size": 60,
+   "reference": "SAGE Experiment B1 rank 1",
+   "recovered_top5": false,
+   "recovered_top10": false
+  },
+  {
+   "pair": "M001_E007_haughton",
+   "target": "M001",
+   "candidate": "E007",
+   "meridian_rank": 1,
+   "pool_size": 60,
+   "reference": "CALIPER Experiment B rank 1",
+   "recovered_top5": true,
+   "recovered_top10": true
+  },
+  {
+   "pair": "L001_E049_ellesmere",
+   "target": "L001",
+   "candidate": "E049",
+   "meridian_rank": 1,
+   "pool_size": 60,
+   "reference": "CALIPER Experiment B rank 1",
+   "recovered_top5": true,
+   "recovered_top10": true
+  },
+  {
+   "pair": "L002_E007_haughton",
+   "target": "L002",
+   "candidate": "E007",
+   "meridian_rank": 6,
+   "pool_size": 60,
+   "reference": "cratered mare geometry",
+   "recovered_top5": false,
+   "recovered_top10": true
+  },
+  {
+   "pair": "M015_E009_massif",
+   "target": "M015",
+   "candidate": "E009",
+   "meridian_rank": 26,
+   "pool_size": 60,
+   "reference": "SAGE L018 top-1 analog reference",
+   "recovered_top5": false,
+   "recovered_top10": false
+  }
+ ],
+ "mineral_top1_changed": 0,
+ "mineral_top1_changed_of": 35,
+ "mineral_mean_tau": 1.0,
+ "feo_link": {
+  "n": 6,
+  "pearson_r": 0.9484723802681017,
+  "mae_wt_pct": 1.2899999999999994,
+  "bias_wt_pct": 1.0799999999999998
+ }
+}

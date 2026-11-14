@@ -1,0 +1,7 @@
+{
+ "s_per_pair_full": 0.0051844278971354164,
+ "s_per_ranking": 0.35552978515625,
+ "s_per_consensus": 1.5395317077636719,
+ "s_full_matrix_135": 26.66473388671875,
+ "complexity": "O(P x n_pairs) per channel; fusion linear in channels"
+}

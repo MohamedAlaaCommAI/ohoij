@@ -1,0 +1,46 @@
+MIT License
+
+Copyright (c) 2026 AnalogAtlas Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DATA LICENSING NOTICE
+
+The MIT licence above covers the repository's source code and project-generated
+tables. The underlying scientific data remain under their upstream terms, which are
+documented per dataset in references/DATA_PROVENANCE.csv and summarized in
+references/NASA_REFERENCES.md and references/NON_NASA_REFERENCES.md:
+
+- NASA Planetary Data System products (MOLA, LOLA, Diviner, MGS TES, CTX): NASA data
+  are generally free of restrictions under U.S. law (public-domain status of U.S.
+  government works); PDS data-use policies apply.
+- NASA/USGS Astrogeology ARD collections (controlled CTX DTMs; LOLA cloud-optimized
+  collection): CC0 1.0 (verified on the AWS Open Data registry pages).
+- JAXA DARTS (Kaguya MI, SELENE products): JAXA DARTS terms of use - open scientific
+  use with attribution.
+- ESA Copernicus (GLO-30 DEM, Sentinel-2): Copernicus open licence - free use with
+  attribution.
+- USGS Astrogeology (geologic maps, Robbins crater databases) and USGS Landsat
+  distribution: USGS public-domain data policy.
+
+Where a downstream redistribution obligation exists under an upstream licence, the
+per-dataset record in references/DATA_PROVENANCE.csv states it. No licence or
+attribution is asserted beyond what the shipped metadata supports.

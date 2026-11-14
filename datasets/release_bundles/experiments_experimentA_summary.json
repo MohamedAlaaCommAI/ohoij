@@ -1,0 +1,164 @@
+{
+ "tau_matrix_mean": {
+  "RAMS-R|RAMS-R": 1.0,
+  "RAMS-R|C7v3-meth": 0.09180790960451977,
+  "RAMS-R|PRISM-L": 0.10995762711864407,
+  "RAMS-R|ORCA-R": 0.009816384180790961,
+  "C7v3-meth|RAMS-R": 0.09180790960451977,
+  "C7v3-meth|C7v3-meth": 1.0,
+  "C7v3-meth|PRISM-L": 0.14173728813559322,
+  "C7v3-meth|ORCA-R": 0.04286723163841808,
+  "PRISM-L|RAMS-R": 0.10995762711864407,
+  "PRISM-L|C7v3-meth": 0.14173728813559322,
+  "PRISM-L|PRISM-L": 1.0,
+  "PRISM-L|ORCA-R": 0.022033898305084742,
+  "ORCA-R|RAMS-R": 0.009816384180790961,
+  "ORCA-R|C7v3-meth": 0.04286723163841808,
+  "ORCA-R|PRISM-L": 0.022033898305084742,
+  "ORCA-R|ORCA-R": 1.0
+ },
+ "top1": {
+  "L011": {
+   "RAMS-R": "E030",
+   "C7v3-meth": "E030",
+   "PRISM-L": "E030",
+   "ORCA-R": "E030"
+  },
+  "L012": {
+   "RAMS-R": "E013",
+   "C7v3-meth": "E031",
+   "PRISM-L": "E013",
+   "ORCA-R": "E007"
+  },
+  "L013": {
+   "RAMS-R": "E001",
+   "C7v3-meth": "E001",
+   "PRISM-L": "E033",
+   "ORCA-R": "E022"
+  },
+  "L014": {
+   "RAMS-R": "E039",
+   "C7v3-meth": "E043",
+   "PRISM-L": "E039",
+   "ORCA-R": "E043"
+  },
+  "L015": {
+   "RAMS-R": "E039",
+   "C7v3-meth": "E039",
+   "PRISM-L": "E039",
+   "ORCA-R": "E007"
+  },
+  "L016": {
+   "RAMS-R": "E001",
+   "C7v3-meth": "E001",
+   "PRISM-L": "E001",
+   "ORCA-R": "E022"
+  },
+  "L017": {
+   "RAMS-R": "E030",
+   "C7v3-meth": "E030",
+   "PRISM-L": "E030",
+   "ORCA-R": "E030"
+  },
+  "L018": {
+   "RAMS-R": "E056",
+   "C7v3-meth": "E056",
+   "PRISM-L": "E056",
+   "ORCA-R": "E043"
+  },
+  "L019": {
+   "RAMS-R": "E015",
+   "C7v3-meth": "E014",
+   "PRISM-L": "E014",
+   "ORCA-R": "E014"
+  },
+  "L020": {
+   "RAMS-R": "E001",
+   "C7v3-meth": "E056",
+   "PRISM-L": "E001",
+   "ORCA-R": "E022"
+  },
+  "L021": {
+   "RAMS-R": "E013",
+   "C7v3-meth": "E013",
+   "PRISM-L": "E013",
+   "ORCA-R": "E027"
+  },
+  "M001": {
+   "RAMS-R": "E013",
+   "C7v3-meth": "E013",
+   "PRISM-L": "E013",
+   "ORCA-R": "E015"
+  },
+  "M002": {
+   "RAMS-R": "E017",
+   "C7v3-meth": "E031",
+   "PRISM-L": "E039",
+   "ORCA-R": "E024"
+  },
+  "M003": {
+   "RAMS-R": "E018",
+   "C7v3-meth": "E018",
+   "PRISM-L": "E042",
+   "ORCA-R": "E018"
+  },
+  "M004": {
+   "RAMS-R": "E013",
+   "C7v3-meth": "E039",
+   "PRISM-L": "E013",
+   "ORCA-R": "E039"
+  },
+  "M005": {
+   "RAMS-R": "E039",
+   "C7v3-meth": "E039",
+   "PRISM-L": "E039",
+   "ORCA-R": "E039"
+  }
+ },
+ "flagship": {
+  "L018": {
+   "RAMS-R": [
+    "E056",
+    "E009",
+    "E043"
+   ],
+   "C7v3-meth": [
+    "E056",
+    "E009",
+    "E043"
+   ],
+   "PRISM-L": [
+    "E056",
+    "E009",
+    "E043"
+   ],
+   "ORCA-R": [
+    "E043",
+    "E041",
+    "E030"
+   ]
+  },
+  "M001": {
+   "RAMS-R": [
+    "E013",
+    "E015",
+    "E016"
+   ],
+   "C7v3-meth": [
+    "E013",
+    "E015",
+    "E028"
+   ],
+   "PRISM-L": [
+    "E013",
+    "E053",
+    "E015"
+   ],
+   "ORCA-R": [
+    "E015",
+    "E013",
+    "E053"
+   ]
+  }
+ }
+}

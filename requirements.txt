@@ -1,0 +1,11 @@
+# MERIDIAN engine
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+pytest>=7.4
+# documentation/figure regeneration (optional)
+matplotlib>=3.8
+reportlab>=4.0
+pypdf>=4.0
+pillow>=10.0

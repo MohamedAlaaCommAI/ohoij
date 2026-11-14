@@ -1,0 +1,13 @@
+......................                                                   [100%]
+=============================== warnings summary ===============================
+my-project/download/AnalogAtlas/meridian/tests/test_meridian.py::test_self_distance_zero
+my-project/download/AnalogAtlas/meridian/tests/test_meridian.py::test_taxonomy_gating_in_fusion
+my-project/download/AnalogAtlas/meridian/tests/test_meridian.py::test_jackknife_deterministic
+my-project/download/AnalogAtlas/meridian/tests/test_meridian.py::test_jackknife_deterministic
+my-project/download/AnalogAtlas/meridian/tests/test_meridian.py::test_full_ranking_smoke
+my-project/download/AnalogAtlas/meridian/tests/test_profile_equivalence.py::test_target_profile_equals_reference
+  meridian/meridian/calibration.py:79: RuntimeWarning: Mean of empty slice
+    return np.nanmean(sig, axis=0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+22 passed, 6 warnings in 5.31s

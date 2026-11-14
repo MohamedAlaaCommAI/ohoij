@@ -1,0 +1,15 @@
+feature_type,pair,decision,treatment
+terrain distributions (binned/datum-free),any,COMMON_DERIVED,channel R core; percentile geometry; chance-normalized
+FeO wt% vs S2 iron-oxide ratio,Moon-Earth,PROXY_ORDINAL,within-body percentile geometry; fusion weight capped 0.5
+geologic age (ordinal),Moon-Mars,PROXY_ORDINAL,period ordinal; NOT_APPLICABLE for Earth-facing pairs
+geologic age,Earth-any,NOT_APPLICABLE,no compatible Earth layer; excluded from numerator and denominator
+crater density,Moon-Mars,COMMON_DERIVED,both crater records complete (Robbins 2018 / Robbins-Hynek 2012)
+crater density,Earth-any,PLANET_SPECIFIC,Earth's eroded record is not commensurable; context only
+Landsat LST vs THEMIS TI,Earth-Mars,NOT_COMMENSURABLE,"non-commensurable units; dossier only, never fused"
+POWER climate,Earth-any,BODY_SPECIFIC,Earth candidate context; never fused cross-planet
+WorldCover / landslide catalog,Earth-any,BODY_SPECIFIC,Earth context; never fused
+ice favorability,Moon polar,BODY_SPECIFIC,Moon polar context; never fused
+illumination statistics,Moon,BODY_SPECIFIC,"operational stream; reported beside, never inside similarity"
+wavelength-tagged terrain (roughness/PSD/TPI),any cross-body,ADMITTED_IF_RESOLVABLE,lambda >= 2 x max(posting) rule (Shannon/Nyquist support); excluded terms reported
+absolute elevation statistics,any cross-body,DATUM_DEPENDENT,"excluded from numerator and denominator (datum geometry, not environment)"
+kernel-scale texture/wavelets/curvature,any cross-body,SUPPORT_DEPENDENT,within-body only (3x3 kernels at different postings are different instruments)

@@ -1,0 +1,36 @@
+site_id,site_name,hemisphere,lat,lon,ice_favorability_0_1
+L001,Taurus-Littrow (Apollo 17),N,20.19,30.77,
+L002,Tranquility Base (Apollo 11),N,0.674,23.473,
+L005,Hadley-Apennine (Apollo 15),N,26.132,3.634,
+L007,Chang'e 3 / Yutu,N,44.121,-19.51,
+L009,Chang'e 5 / Rümker,N,43.06,-51.92,
+L021,Peary Crater (north pole),N,88.6,33.0,0.091
+L022,Aristarchus,N,23.73,-47.49,
+L023,Copernicus,N,9.62,-20.08,
+L025,Sinus Iridum,N,44.1,-31.5,
+L026,Mare Serenitatis,N,28.0,17.5,
+L027,Reiner Gamma,N,7.5,-59.0,
+L028,Rima Bode,N,13.3,3.6,
+L029,Sulpicius Gallus,N,19.6,11.4,
+L030,Vallis Schröteri,N,26.2,-49.3,
+L034,Ina (D-Caldera),N,18.66,5.3,
+L035,Marius Hills,N,13.9,-57.5,
+L003,Apollo 12 / Surveyor 3,S,-3.012,-23.422,0.0011
+L004,Fra Mauro (Apollo 14),S,-3.645,-17.472,0.0011
+L006,Descartes (Apollo 16),S,-8.973,15.501,
+L008,Von Kármán (Chang'e 4),S,-45.457,177.588,
+L010,Chang'e 6 / Apollo crater,S,-42.1,-153.8,
+L011,Shackleton Crater,S,-89.85,0.0,0.0323
+L012,Haworth Crater,S,-86.8,-4.5,0.1047
+L013,Cabeus Crater,S,-84.9,-35.5,0.5311
+L014,Faustini Crater,S,-87.3,77.0,0.4351
+L015,Nobile Crater,S,-85.2,52.8,0.0258
+L016,de Gerlache Crater,S,-88.5,-3.7,0.1009
+L017,Malapert Massif,S,-85.8,0.7,0.0474
+L018,Mons Mouton,S,-85.7,5.0,0.042
+L019,Amundsen Crater,S,-84.5,82.8,0.0434
+L020,Shoemaker Crater,S,-88.1,44.9,0.321
+L024,Tycho,S,-43.31,-11.36,0.001
+L031,South Pole-Aitken center,S,-53.0,-169.0,
+L032,Mare Orientale,S,-19.0,-94.0,0.0035
+L033,Gassendi,S,-17.55,-39.96,0.0011

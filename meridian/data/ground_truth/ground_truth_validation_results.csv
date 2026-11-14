@@ -1,0 +1,7 @@
+validation_class,comparison,values,residual_or_metric,verdict,provenance_note
+ELEVATION_LINK,L007 Chang'e 3 window mean vs published landing elevation,"-2,635.94 m (recomputed SLDEM 12-km) vs ~ -2,632 m",residual ~ -4 m,PASS at window footprint,recomputed this release; published value report-based
+ELEVATION_LINK,L008 Chang'e 4 window mean vs published landing elevation,"-5,924.11 m (recomputed SLDEM 12-km) vs ~ -5,926 m",residual ~ +2 m,PASS at window footprint,recomputed this release; published value report-based
+ELEVATION_LINK,L002 Tranquility Base window mean vs published mare elevation,"-1,917.32 m (recomputed SLDEM 12-km) vs ~ -1,900 m class",residual ~ -17 m,PASS at window footprint,recomputed this release; published value report-based
+PIPELINE_CHECK,Olympus Mons MOLA window mean vs shield-summit class,"+18,508.7 m vs ~ +21 km summit / +18.5 km caldera-floor class",consistent,PASS (physical sanity),acquisition report spot-check reproduced independently
+MOON_MINERALOGY,Kaguya MI FeO at Apollo/Luna sites vs returned-sample bulk soil FeO,see ground_truth_validation_results notes; MAE/r computed per execution (report section),see report,MEASURED_AGREEMENT_AT_FOOTPRINT_LEVEL,Lunar Sourcebook Table 7.16 values REPORT_BASED_CITATION; orbital values MEASURED (Expanded-Data)
+MARS_ELEVATION,M001/M002 MOLA window means vs published landing elevations,see report section (window-center documented; ORCA values report-based),documented,PARTIAL (centering convention differs between packages),both are real MOLA-derived numbers; centers differ

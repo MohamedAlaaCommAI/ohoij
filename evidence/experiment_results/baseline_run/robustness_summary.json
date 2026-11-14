@@ -1,0 +1,17 @@
+{
+ "noise_tau_mean": {
+  "noise_10pct": 0.9601129943502824,
+  "noise_2pct": 0.9928813559322034,
+  "noise_5pct": 0.9867796610169492
+ },
+ "noise_flip_rate": {
+  "noise_10pct": 0.0,
+  "noise_2pct": 0.0,
+  "noise_5pct": 0.0
+ },
+ "blank_tau_mean": {
+  "blank_10pct": 0.5570621468926553,
+  "blank_30pct": 0.3752542372881356
+ },
+ "pool_top1_agreement_median": 0.5083333333333333
+}
