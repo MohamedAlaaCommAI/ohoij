@@ -35,3 +35,4 @@ Thumbs.db
 .env
 .env.*
 *.pem
+frontend/tsconfig.tsbuildinfo
