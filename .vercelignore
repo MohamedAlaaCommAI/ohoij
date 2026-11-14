@@ -1,0 +1,16 @@
+# Static demo deploys build only frontend/. Excluding the engine tree, datasets and the
+# root requirements.txt keeps uploads slim and stops Vercel zero-config from detecting
+# this repository as a Python project (no api/ entrypoint exists by design — the site
+# ships precomputed, hash-verified results; the engine is an offline CLI, see
+# HOW_TO_RUN.md).
+.git
+.github
+datasets
+documentation
+evidence
+meridian
+pipelines
+references
+requirements.txt
+CITATION.cff
+**/node_modules

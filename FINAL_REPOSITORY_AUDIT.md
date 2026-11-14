@@ -11,9 +11,9 @@ final tree (scripts in the build toolchain: `build_repo.py`, `gen_provenance.py`
 
 | Path | Files | Contents |
 |---|---|---|
-| root | 7 | `README.md`, `HOW_TO_RUN.md`, `FINAL_REPOSITORY_AUDIT.md`, `CITATION.cff`, `LICENSE`, `requirements.txt`, `.gitignore` |
+| root | 9 | `README.md`, `HOW_TO_RUN.md`, `FINAL_REPOSITORY_AUDIT.md`, `CITATION.cff`, `LICENSE`, `requirements.txt`, `.gitignore`, `vercel.json`, `.vercelignore` |
 | `meridian/` | 50 | MERIDIAN engine (12 modules), 2 runners, 22-test suite, packaged `data/` (29 files, 1.94 MB) |
-| `frontend/` | 35 | React 18 + TS + Vite 5 app, screenshots, `dist/` production build (untracked; rebuilt by CI/local) |
+| `frontend/` | 34 | React 18 + TS + Vite 5 app, screenshots, `dist/` production build (untracked; rebuilt by CI/local) |
 | `pipelines/` | 8 | acquisition (`enumerate_drive`, `download_*`), regeneration (`gen_frontend_data`, `make_figures`, `update_feature_dictionary`), architecture diagram |
 | `datasets/` | 21 | data-release documentation layer: metadata (4), dictionaries (2), release bundles (13), SHA-256 integrity report, README |
 | `evidence/` | 24 | `experiment_results/baseline_run/` (12), `experiment_results/expanded_run/` (4), `figures/` (5), `reproducibility/` (2), `environment.json` |
@@ -21,7 +21,7 @@ final tree (scripts in the build toolchain: `build_repo.py`, `gen_provenance.py`
 | `documentation/` | 8 | architecture, methodology, mathematical model, algorithm, data provenance, validation, challenge alignment, reproducibility |
 | `.github/` | 1 | CI workflow (`tests.yml`: Python suite + frontend build) |
 
-**Total: 157 tracked files, 13.51 MB** (excluding `node_modules/`, `frontend/dist/`, local run
+**Total: 159 tracked files, 13.51 MB** (excluding `node_modules/`, `frontend/dist/`, local run
 outputs `meridian/runs*/`, and the TypeScript build info — all covered by `.gitignore`). Source code: 3,631 lines of
 Python (engine + pipelines), 1,891 lines of TypeScript/TSX.
 

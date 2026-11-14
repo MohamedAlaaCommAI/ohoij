@@ -166,3 +166,18 @@ proxies, no delete-1 posteriors, and expanded-pool S values are NOT absolutely c
 baseline S values (different chance null). See
 [`documentation/validation_and_results.md`](documentation/validation_and_results.md) for the
 full list.
+
+## 9. Deploying the demo site (Vercel)
+
+The repository includes `vercel.json` (root): Vercel runs `cd frontend && npm ci && npm run
+build` and serves `frontend/dist` with SPA rewrites — no other project settings are needed.
+Import the repository in the Vercel dashboard (or run `npx vercel` from the repo root) and
+the deploy completes without manual configuration. `.vercelignore` excludes the engine
+tree, datasets and the root `requirements.txt` from the deploy context; this is deliberate —
+without it, Vercel's zero-config detection sees `requirements.txt`, classifies the project
+as a Python app and fails with "Unable to find any Python entrypoints" (it looks for
+`app.py` / `api/*.py` exporting `app`, which this project does not have). The architecture
+is static by design (§8): the site serves executed, hash-verified results, and MERIDIAN
+itself is an offline CLI that does not run on Vercel. To preview the production build
+locally instead: `cd frontend/dist && python3 -m http.server 8080`, or `npm run preview`
+inside `frontend/`.

@@ -121,6 +121,19 @@ cd ../frontend && npm install && npm run dev
 Full guide: [`HOW_TO_RUN.md`](HOW_TO_RUN.md) · reproduction fidelity:
 [`documentation/reproducibility.md`](documentation/reproducibility.md).
 
+## Deploying the demo (Vercel)
+
+The repository ships `vercel.json`, so importing it into Vercel deploys the static demo
+with zero configuration: Vercel runs the frontend production build and serves
+`frontend/dist` (SPA rewrites included). `.vercelignore` keeps the engine tree, the
+datasets and the root `requirements.txt` out of the deploy context, which prevents
+Vercel's zero-config detection from mistaking the repository for a Python app (the
+"Unable to find any Python entrypoints" build error) — there is no server component by
+design; the site serves precomputed, hash-verified results while MERIDIAN stays an
+offline CLI (see Quick start). The alternative manual setup — project settings,
+Root Directory = `frontend` (Vercel then auto-detects Vite) — produces the same result
+without `vercel.json`.
+
 ## Repository map
 
 ```
